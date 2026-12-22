@@ -1,0 +1,3 @@
+{
+  "rewrites": [{ "source": "/", "destination": "/hwaseong-gate-app.html" }]
+}
